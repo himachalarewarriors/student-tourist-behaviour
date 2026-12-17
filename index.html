@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>पर्यटक व्यवहार सर्वेक्षण प्रश्नावली</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f0f4f8;
+      color: #222;
+      margin: 0;
+      padding: 15px;
+    }
+    .container {
+      max-width: 650px;
+      margin: auto;
+      background: #ffffff;
+      padding: 25px 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    }
+    h2 {
+      text-align: center;
+      color: #1b4965;
+      margin-bottom: 5px;
+    }
+    .subtitle {
+      text-align: center;
+      color: #555;
+      font-size: 14px;
+      margin-bottom: 15px;
+    }
+    .fb-top-bar {
+      text-align: center;
+      margin-bottom: 20px;
+      padding-bottom: 15px;
+      border-bottom: 1px solid #e0e8e3;
+    }
+    .fb-btn {
+      display: inline-block;
+      background-color: #1877F2;
+      color: #ffffff;
+      text-decoration: none;
+      padding: 8px 18px;
+      border-radius: 6px;
+      font-weight: bold;
+      font-size: 14px;
+    }
+    .fb-btn:hover {
+      background-color: #145dbf;
+    }
+    h3 {
+      color: #2c6e49;
+      border-bottom: 2px solid #e0e8e3;
+      padding-bottom: 5px;
+      margin-top: 25px;
+      font-size: 17px;
+    }
+    label {
+      display: block;
+      font-weight: 600;
+      margin-top: 15px;
+      margin-bottom: 6px;
+      font-size: 15px;
+    }
+    input[type="text"], select {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 15px;
+      box-sizing: border-box;
+      background-color: #fafafa;
+    }
+    button {
+      width: 100%;
+      background-color: #1b4965;
+      color: white;
+      padding: 14px;
+      border: none;
+      border-radius: 6px;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      margin-top: 30px;
+    }
+    button:hover {
+      background-color: #13354a;
+    }
+    #msg {
+      text-align: center;
+      margin-top: 15px;
+      font-weight: bold;
+      font-size: 15px;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <h2>पर्यटक व्यवहार सर्वेक्षण प्रश्नावली</h2>
+  <div class="subtitle">(Tourist Behaviour Sample Survey)</div>
+
+  <!-- Top Facebook Page Link -->
+  <div class="fb-top-bar">
+    <a href="यहाँ_अपना_FACEBOOK_PAGE_LINK_पेस्ट_करें" target="_blank" class="fb-btn">
+      📘 Follow: Millions of Opportunities
+    </a>
+  </div>
+
+  <form id="behaviourForm">
+    
+    <h3>भाग 1: सामान्य एवं यात्रा जानकारी</h3>
+
+    <label for="student_name">1. छात्र साक्षात्कारकर्ता का नाम (Student Name):</label>
+    <input type="text" id="student_name" name="student_name" placeholder="छात्र का नाम लिखें" required>
+
+    <label for="age">2. पर्यटक का आयु वर्ग:</label>
+    <select id="age" name="age" required>
+      <option value="">-- आयु वर्ग चुनें --</option>
+      <option value="18-25 वर्ष">18–25 वर्ष</option>
+      <option value="26-40 वर्ष">26–40 वर्ष</option>
+      <option value="41-60 वर्ष">41–60 वर्ष</option>
+      <option value="60 वर्ष से अधिक">60 वर्ष से अधिक</option>
+    </select>
+
+    <label for="state">3. आप किस राज्य से आए हैं? (Home State):</label>
+    <input type="text" id="state" name="state" placeholder="जैसे: पंजाब, हरियाणा, दिल्ली, हिमाचल प्रदेश" required>
+
+    <label for="month">4. डेटा संग्रह का महीना:</label>
+    <select id="month" name="month" required>
+      <option value="">-- महीना चुनें --</option>
+      <option value="जनवरी">जनवरी</option>
+      <option value="फरवरी">फरवरी</option>
+      <option value="मार्च">मार्च</option>
+      <option value="अप्रैल">अप्रैल</option>
+      <option value="मई">मई</option>
+      <option value="जून">जून</option>
+      <option value="जुलाई">जुलाई</option>
+      <option value="अगस्त">अगस्त</option>
+      <option value="सितंबर">सितंबर</option>
+      <option value="अक्टूबर">अक्टूबर</option>
+      <option value="नवंबर">नवंबर</option>
+      <option value="दिसंबर">दिसंबर</option>
+    </select>
+
+    <label for="companion">5. आप किसके साथ यात्रा कर रहे हैं?</label>
+    <select id="companion" name="companion" required>
+      <option value="">-- चुनें --</option>
+      <option value="अकेले (Solo)">अकेले (Solo)</option>
+      <option value="परिवार के साथ">परिवार के साथ (With Family)</option>
+      <option value="दोस्तों के साथ">दोस्तों के साथ (With Friends)</option>
+      <option value="टूर ग्रुप के साथ">टूर ग्रुप के साथ (Tour Group)</option>
+    </select>
+
+    <h3>भाग 2: निर्णय और योजना व्यवहार</h3>
+
+    <label for="info_source">6. आपको इस पर्यटन स्थल के बारे में जानकारी कहाँ से मिली?</label>
+    <select id="info_source" name="info_source" required>
+      <option value="">-- स्रोत चुनें --</option>
+      <option value="सोशल मीडिया (Instagram/YouTube)">सोशल मीडिया (Instagram / YouTube)</option>
+      <option value="दोस्तों या परिवार की सलाह से">दोस्तों या परिवार की सलाह से</option>
+      <option value="ट्रैवल वेबसाइट या ब्लॉग">ट्रैवल वेबसाइट या ब्लॉग</option>
+      <option value="ट्रैवल एजेंट">ट्रैवल एजेंट</option>
+    </select>
+
+    <label for="planning">7. आपने इस यात्रा की योजना कितने समय पहले बनाई थी?</label>
+    <select id="planning" name="planning" required>
+      <option value="">-- समय चुनें --</option>
+      <option value="अचानक (बिना पूर्व योजना के)">अचानक (बिना किसी पूर्व योजना के)</option>
+      <option value="1 सप्ताह पहले">1 सप्ताह पहले</option>
+      <option value="2-4 सप्ताह पहले">2–4 सप्ताह पहले</option>
+      <option value="1 महीने से अधिक पहले">1 महीने से अधिक पहले</option>
+    </select>
+
+    <label for="motivation">8. इस स्थान को चुनने का सबसे मुख्य कारण क्या था?</label>
+    <select id="motivation" name="motivation" required>
+      <option value="">-- मुख्य कारण चुनें --</option>
+      <option value="प्राकृतिक सुंदरता और शांति">प्राकृतिक सुंदरता और शांति</option>
+      <option value="साहसिक गतिविधियाँ">साहसिक गतिविधियाँ (Adventure)</option>
+      <option value="स्थानीय संस्कृति और भोजन">स्थानीय संस्कृति और भोजन</option>
+      <option value="बजट के अनुकूल होना">बजट के अनुकूल होना</option>
+    </select>
+
+    <h3>भाग 3: खर्च और खरीदारी व्यवहार</h3>
+
+    <label for="budget">9. इस यात्रा पर आपका प्रति व्यक्ति अनुमानित बजट कितना है?</label>
+    <select id="budget" name="budget" required>
+      <option value="">-- बजट चुनें --</option>
+      <option value="₹2,000 से कम">₹2,000 से कम</option>
+      <option value="₹2,000 - ₹5,000">₹2,000 – ₹5,000</option>
+      <option value="₹5,001 - ₹10,000">₹5,001 – ₹10,000</option>
+      <option value="₹10,000 से अधिक">₹10,000 से अधिक</option>
+    </select>
+
+    <label for="spending">10. आप सबसे अधिक पैसा किस पर खर्च कर रहे हैं?</label>
+    <select id="spending" name="spending" required>
+      <option value="">-- खर्च श्रेणी चुनें --</option>
+      <option value="ठहरने (होटल / होमस्टे) पर">ठहरने (होटल / होमस्टे) पर</option>
+      <option value="भोजन और स्थानीय व्यंजनों पर">भोजन और स्थानीय व्यंजनों पर</option>
+      <option value="यात्रा और स्थानीय परिवहन पर">यात्रा और स्थानीय परिवहन पर</option>
+      <option value="स्थानीय हस्तशिल्प और खरीदारी पर">स्थानीय हस्तशिल्प और खरीदारी पर</option>
+    </select>
+
+    <h3>भाग 4: जिम्मेदार और पर्यावरणीय व्यवहार</h3>
+
+    <label for="water_bottle">11. क्या आप प्लास्टिक की बोतलों के बजाय अपनी पानी की बोतल साथ रखते हैं?</label>
+    <select id="water_bottle" name="water_bottle" required>
+      <option value="">-- चुनें --</option>
+      <option value="हमेशा">हमेशा (Always)</option>
+      <option value="कभी-कभी">कभी-कभी (Sometimes)</option>
+      <option value="नहीं">नहीं (Never)</option>
+    </select>
+
+    <label for="waste_disposal">12. कचरा निपटान के लिए आप क्या करते हैं?</label>
+    <select id="waste_disposal" name="waste_disposal" required>
+      <option value="">-- चुनें --</option>
+      <option value="केवल कूड़ेदान (Dustbin) का उपयोग">केवल कूड़ेदान (Dustbin) का उपयोग करता हूँ</option>
+      <option value="कूड़ेदान न मिलने पर बैग में रखना">कूड़ेदान न मिलने पर कचरा अपने बैग में रखता हूँ</option>
+      <option value="खुले में फेंक देना">खुले में फेंक देता हूँ</option>
+    </select>
+
+    <label for="accommodation">13. आप यात्रा के दौरान किस प्रकार के आवास (Accommodation) को प्राथमिकता देते हैं?</label>
+    <select id="accommodation" name="accommodation" required>
+      <option value="">-- आवास चुनें --</option>
+      <option value="स्थानीय परिवारों द्वारा चलाए जाने वाले होमस्टे">स्थानीय परिवारों द्वारा चलाए जाने वाले होमस्टे (Local Homestays)</option>
+      <option value="बजट होटल या गेस्ट हाउस">बजट होटल या गेस्ट हाउस (Budget Hotels / Guest Houses)</option>
+      <option value="बड़े रिसॉर्ट या लक्ज़री होटल">बड़े रिसॉर्ट या लक्ज़री होटल (Resorts / Luxury Hotels)</option>
+      <option value="कैंपिंग या इको-लॉज">कैंपिंग या इको-लॉज (Camping / Eco-Lodges)</option>
+    </select>
+
+    <button type="submit" id="submitBtn">सर्वेक्षण जमा करें (Submit)</button>
+    <div id="msg"></div>
+  </form>
+</div>
+
+<script>
+  // नीचे अपना Google Apps Script Web App URL पेस्ट करें
+  const scriptURL = 'https://script.google.com/macros/s/AKfycby6yAQitfybcJoe6XncoOSAFGeTP81hGTMIwPrzPhmfBTnV1dBFjAqAoNh099sVPnJ1IQ/exec';
+  const form = document.getElementById('behaviourForm');
+  const msg = document.getElementById('msg');
+  const btn = document.getElementById('submitBtn');
+
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    btn.disabled = true;
+    btn.innerText = "डेटा भेजा जा रहा है...";
+    msg.innerHTML = "";
+
+    fetch(scriptURL, { method: 'POST', body: new FormData(form) })
+      .then(response => {
+        msg.style.color = "#2c6e49";
+        msg.innerHTML = "✅ धन्यवाद! पर्यटक व्यवहार डेटा सफलतापूर्वक सेव हो गया है।";
+        form.reset();
+        btn.disabled = false;
+        btn.innerText = "सर्वेक्षण जमा करें (Submit)";
+      })
+      .catch(error => {
+        msg.style.color = "red";
+        msg.innerHTML = "❌ त्रुटि! डेटा नहीं भेजा जा सका। कृपया Web App URL जांचें।";
+        btn.disabled = false;
+        btn.innerText = "सर्वेक्षण जमा करें (Submit)";
+      });
+  });
+</script>
+
+</body>
+</html>
